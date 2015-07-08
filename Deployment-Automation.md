@@ -1,0 +1,1 @@
+https://ftploy.com/ is being used to automatically push changes from GitHub to beta.iBekya.com on BlueHost
